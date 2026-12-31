@@ -1,0 +1,23 @@
+body{font-family:Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;letter-spacing:-.01em}
+main h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:36px 0 14px;font-weight:600}
+header{background:#0b2a1ef2;backdrop-filter:blur(14px);border-bottom:1px solid #c9a44c66}
+header .brand{font:700 1.35rem 'Cormorant Garamond',Georgia,serif;color:#f6e6b4}
+nav a.on{box-shadow:inset 0 2px #c9a44c}
+.card{border:1px solid #e6c77a2e;border-radius:18px;box-shadow:0 1px 2px #13231a0d,0 12px 32px -18px #13231a40}
+.rail a{transition:transform .25s,box-shadow .25s}.rail a:hover{box-shadow:0 22px 40px -20px #13231a66}
+.hero{min-height:min(76vh,680px);border:0;border-radius:28px;background:linear-gradient(90deg,#061a11e6,#061a1166 60%,#061a1122),linear-gradient(#0000 40%,#061a11cc),url(hero.jpg) center bottom/cover}
+.hero h1{font-weight:600;font-size:clamp(2.6rem,7vw,5.2rem);line-height:1.02;max-width:12ch}
+.hero p{max-width:44ch;color:#e8eee6}
+.btn{border-radius:99px;padding:14px 26px;font-weight:600}
+.hero .btn.light{background:linear-gradient(135deg,#f8e7ae,#c9a44c);color:#13231a}
+.impact{border-radius:24px}
+.find{display:flex;gap:8px;background:#10261b;border:1px solid #e6c77a55;padding:8px;border-radius:99px;box-shadow:0 18px 36px -20px #13231a66;margin:-30px auto 22px;max-width:620px;position:relative}
+.find input{border:0;border-radius:99px;margin:0;min-width:0}.find button{border-radius:99px;margin:0;padding-inline:28px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;list-style:none;padding:0;counter-reset:s;margin:0}
+.steps li{counter-increment:s;border-top:1px solid #c9a44c;padding-top:14px}
+.steps li::before{content:counter(s);font:600 2.4rem 'Cormorant Garamond',Georgia,serif;color:#e6c77a}
+.steps b{display:block;margin:2px 0}
+.reveal{opacity:0;translate:0 18px}.reveal.in{opacity:1;translate:0;transition:opacity .6s,translate .6s}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;translate:none}}
+.donor .quick,.donor .hero a[href="#scan"]{display:none}

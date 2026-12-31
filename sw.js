@@ -1,0 +1,3 @@
+self.addEventListener('fetch',e=>{const u=e.request.url;if(e.request.method!='GET'||u.includes('tile.openstreetmap'))return;
+e.respondWith(caches.open('chittoor15').then(c=>fetch(e.request).then(r=>{if(r.status!=206)c.put(e.request,r.clone());return r}).catch(()=>c.match(e.request))))});
+self.addEventListener('install',e=>e.waitUntil(caches.open('chittoor15').then(c=>c.addAll(['./','index.html','styles.css','premium.css','app.js','species.js','features.js','mango.jpg','neem.jpg','manifest.json','icon.svg','intro.css','intro.js','theme.css','motion.js','hero.jpg','login.css','dashboard.css','dashboard.js','trees.js','tamarind.jpg','jamun.jpg','pongamia.jpg','peepal.jpg','login-bg.jpg']))));

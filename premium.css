@@ -1,0 +1,8 @@
+.sc{display:block;color:var(--t);text-decoration:none}
+.sp{width:100%;aspect-ratio:4/3;object-fit:contain;background:#0006;border-radius:14px}
+div.sc .sp{max-height:460px}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:9px 6px;border-bottom:1px solid #e6c77a33}th{color:#e6c77a;width:38%}
+.deck{min-height:60vh;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:32px}
+.deck h2{font-size:clamp(2rem,6vw,3.6rem)}.deck p{font-size:1.3rem}
+.deck button{width:auto}
+:focus-visible{outline:3px solid #e6c77a;outline-offset:2px}
